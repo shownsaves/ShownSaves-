@@ -1,7 +1,9 @@
-ShownSaves — Personal Money Planner
+ShownSaves — Money Planner
 
-Upload index.html to the root of your GitHub repository and enable GitHub Pages from Settings > Pages (Deploy from branch: main, folder: /root).
+Upload index.html to the root of your GitHub Pages repository.
 
-The app stores its records in the browser localStorage. Export a backup before clearing browser data or changing devices.
+This update refreshes the visual design and mobile onboarding presentation while preserving the existing app features, JavaScript handlers, localStorage key, and saved data format.
 
-On first setup, enter your name, income pattern, currency, and the amount you want to add as your starting balance. A positive amount is recorded as an income transaction so it appears in Available balance and Income this month. For Daily wages, enter the wages earned so far that you want credited to the starting balance.
+Features include overview, transactions, budgets, savings goals, bills and subscriptions, lend and borrow tracking, daily emotion journal, Shown money coach (offline rule-based guidance), insights, calculators, currency preferences, backup/restore, and app PIN.
+
+Data is stored locally in the browser. Export a backup before clearing browser data or moving to another device. The PIN is a basic in-browser lock, not encryption.
