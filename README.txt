@@ -1,15 +1,7 @@
-ShownSaves
-==========
+ShownSaves — Personal Money Planner
 
-A browser-based personal money planner.
+Upload index.html to the root of your GitHub repository and enable GitHub Pages from Settings > Pages (Deploy from branch: main, folder: /root).
 
-To publish with GitHub Pages:
-1. Upload index.html and README.txt to the root of your GitHub repository.
-2. Open Settings > Pages.
-3. Select Deploy from a branch, branch main, folder /(root), then Save.
+The app stores its records in the browser localStorage. Export a backup before clearing browser data or changing devices.
 
-Bills & subscriptions:
-- Use the date picker to choose the full due date.
-- Upcoming reminders display the weekday, day of the month, and month (for example: Saturday, 12 December).
-
-Data is stored in this browser using localStorage. Export a backup before clearing browser data or changing devices.
+On first setup, enter your name, income pattern, currency, and the amount you want to add as your starting balance. A positive amount is recorded as an income transaction so it appears in Available balance and Income this month. For Daily wages, enter the wages earned so far that you want credited to the starting balance.
