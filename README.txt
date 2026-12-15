@@ -1,13 +1,10 @@
 ShownSaves — Money Planner
 
-Upload index.html to the root of your GitHub Pages repository.
+Upload index.html to the root of your GitHub Pages repository, replacing the existing index.html.
 
-This update refreshes the visual design and mobile onboarding presentation while preserving the existing app features, JavaScript handlers, localStorage key, and saved data format.
+This update changes the visual design only. Existing page markup, feature IDs, JavaScript handlers, localStorage key, PIN logic, transactions, budgets, goals, bills, journal, Shown coach, reports, calculators, backup and restore remain in place.
 
-Features include overview, transactions, budgets, savings goals, bills and subscriptions, lend and borrow tracking, daily emotion journal, Shown money coach (offline rule-based guidance), insights, calculators, currency preferences, backup/restore, and app PIN.
-
-Data is stored locally in the browser. Export a backup before clearing browser data or moving to another device. The PIN is a basic in-browser lock, not encryption.
-
-
-Savings goal date update:
-The Target date picker now blocks dates before the user's current local date. The app also validates the date when saving a goal, so a past date cannot be saved even if entered manually. Existing saved goals and all other app features/design are preserved.
+Design system:
+- Light: warm off-white #F3F5F0, white cards, signature lime #C5F45A.
+- Dark: deep charcoal #0C0D11, layered charcoal cards, signature lime #C5F45A.
+- Inter typography with Manrope and system fallbacks.
